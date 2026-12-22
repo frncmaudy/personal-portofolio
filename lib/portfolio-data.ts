@@ -174,7 +174,7 @@ export const ABOUT_CONTENT = {
 export const ABOUT_POLAROIDS: PolaroidItem[] = [
   {
     id: "pol-1",
-    caption: "Activity Highlight 01",
+    caption: "A Moment with Sahabat Pipi Merah",
     note: "campus & project moments",
     rotation: "-rotate-2",
     accent: "sky",
@@ -183,7 +183,7 @@ export const ABOUT_POLAROIDS: PolaroidItem[] = [
   },
   {
     id: "pol-2",
-    caption: "Activity Highlight 04",
+    caption: "The Team Behind NUSARA",
     note: "memorable moments",
     rotation: "rotate-1",
     accent: "pink",
@@ -201,7 +201,7 @@ export const ABOUT_POLAROIDS: PolaroidItem[] = [
   },
   {
     id: "pol-4",
-    caption: "Team Collaboration",
+    caption: "A Little Piece of Campus Life",
     note: "together in action",
     rotation: "-rotate-1",
     accent: "lilac",

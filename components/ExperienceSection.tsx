@@ -227,6 +227,34 @@ export const EXPERIENCE_CATEGORIES: ExperienceCategoryFolder[] = [
         organization: "Swayanaka Jakarta",
         subtitle: "Position: Human Resources Management",
         period: "February 2024 – February 2026",
+        gallery: [
+          {
+            src: "/images/swayanaka-team.jpg",
+            alt: "Swayanaka Jakarta team documentation",
+            caption:
+              "Swayanaka Jakarta · Human Resources Management Team",
+          },
+          {
+            src: "/images/swayanaka-event.jpg",
+            alt: "Swayanaka Jakarta community and environmental activity",
+            caption:
+              "Swayanaka Jakarta · Community & Youth Program Activity",
+          },
+          {
+            src: "/images/swayanaka-cert-2026.jpg",
+            alt: "Sertifikat Anggota Divisi PSDM Swayanaka Jakarta 2025–2026",
+            caption:
+              "Official Certificate · Swayanaka Jakarta PSDM (Feb 2025 – Jan 2026)",
+            fit: "contain",
+          },
+          {
+            src: "/images/swayanaka-cert-2025.jpg",
+            alt: "Sertifikat Anggota Divisi PSDM Swayanaka Jakarta 2024–2025",
+            caption:
+              "Official Certificate · Swayanaka Jakarta PSDM (Feb 2024 – Feb 2025)",
+            fit: "contain",
+          },
+        ],
         summary:
           "Contributed to human resource management activities supporting organizational operations and volunteer management. Engaged in recruitment processes, internal coordination, and employee relations to ensure a productive and supportive working environment.",
         contributions: [
