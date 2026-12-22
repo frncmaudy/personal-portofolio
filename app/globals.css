@@ -1,26 +1,180 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-cream: #F8F7F2;
+  --ink-black: #171717;
+  --sky-blue: #A9D8F0;
+  --fresh-green: #25C76A;
+  --butter-yellow: #F2C94C;
+  --playful-pink: #F29BB8;
+  --soft-lilac: #C9B9ED;
+  --warm-orange: #F2A16F;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream: #F8F7F2;
+  --color-ink: #171717;
+  --color-sky: #A9D8F0;
+  --color-fresh: #25C76A;
+  --color-butter: #F2C94C;
+  --color-pink: #F29BB8;
+  --color-lilac: #C9B9ED;
+  --color-orange: #F2A16F;
+
+  --font-display: var(--font-anton);
+  --font-serif: var(--font-instrument-serif);
+  --font-sans: var(--font-dm-sans);
+  --font-hand: var(--font-caveat);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Tactile scrapbook, paper grain & bedroom wallpaper utilities */
+.paper-grain {
+  background-color: #F8F7F2;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+.wallpaper-stripes {
+  background-color: #F5F3EB;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(
+      90deg,
+      rgba(169, 184, 154, 0.08) 0px,
+      rgba(169, 184, 154, 0.08) 28px,
+      transparent 28px,
+      transparent 56px
+    );
+}
+
+.wallpaper-sky-linen {
+  background-color: #F3F7FA;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, rgba(169, 216, 240, 0.14) 0%, rgba(248, 247, 242, 0.6) 100%);
+}
+
+.wallpaper-warm-fleck {
+  background-color: #FAF6EC;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E"),
+    radial-gradient(rgba(242, 161, 111, 0.16) 1.25px, transparent 1.25px);
+  background-size: 200px 200px, 26px 26px;
+}
+
+.wallpaper-sage-mist {
+  background-color: #F4F7F3;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E"),
+    linear-gradient(180deg, #F8F7F2 0%, rgba(217, 232, 218, 0.38) 100%);
+}
+
+.wallpaper-vintage-botanical {
+  background-color: #F7F4EA;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg width='96' height='96' viewBox='0 0 96 96' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%236E7D54' stroke-opacity='0.11' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M24 72 C24 54 32 40 44 26'/%3E%3Cpath d='M31 54 C23 50 20 43 22 37 C28 39 33 46 31 54 Z'/%3E%3Cpath d='M36 42 C44 39 50 43 51 49 C44 51 38 48 36 42 Z'/%3E%3Cpath d='M70 28 C70 42 64 54 54 66'/%3E%3Cpath d='M64 44 C71 47 75 53 73 59 C67 57 63 51 64 44 Z'/%3E%3Ccircle cx='44' cy='23' r='1.6' fill='%236E7D54' fill-opacity='0.12' stroke='none'/%3E%3Ccircle cx='78' cy='76' r='1.3' fill='%236E7D54' fill-opacity='0.1' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 200px 200px, 96px 96px;
+}
+
+.graph-pocket {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(to right, rgba(23, 23, 23, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 23, 23, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Seamless vertical fade bridge between wallpaper sections */
+.section-blend {
+  position: relative;
+}
+
+.section-blend::before,
+.section-blend::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 96px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.section-blend::before {
+  top: 0;
+  background: linear-gradient(to bottom, #F8F7F2 0%, rgba(248, 247, 242, 0) 100%);
+}
+
+.section-blend::after {
+  bottom: 0;
+  background: linear-gradient(to top, #F8F7F2 0%, rgba(248, 247, 242, 0) 100%);
+}
+
+.section-blend > :not(.fixed) {
+  position: relative;
+  z-index: 2;
+}
+
+.hard-shadow {
+  box-shadow: 4px 4px 0px #171717;
+}
+
+.hard-shadow-sm {
+  box-shadow: 2px 2px 0px #171717;
+}
+
+.polaroid-shadow {
+  box-shadow: 0 10px 25px -8px rgba(23, 23, 23, 0.16), 0 2px 6px -2px rgba(23, 23, 23, 0.08);
+}
+
+.washi-tape {
+  background: rgba(242, 201, 76, 0.65);
+  backdrop-filter: blur(1px);
+  border-left: 2px dashed rgba(23, 23, 23, 0.15);
+  border-right: 2px dashed rgba(23, 23, 23, 0.15);
+}
+
+@keyframes frame-sway {
+  0% {
+    transform: rotate(0deg);
+  }
+  20% {
+    transform: rotate(4deg);
+  }
+  45% {
+    transform: rotate(-3.5deg);
+  }
+  70% {
+    transform: rotate(2deg);
+  }
+  85% {
+    transform: rotate(-1deg);
+  }
+  100% {
+    transform: rotate(0deg);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.hanging-frame-pivot {
+  transform-origin: 50% 6px;
+}
+
+.hanging-frame-pivot:hover,
+.hanging-frame-pivot:focus-visible,
+.hanging-frame-sway {
+  animation: frame-sway 1.6s cubic-bezier(0.36, 0.07, 0.19, 0.97) 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
