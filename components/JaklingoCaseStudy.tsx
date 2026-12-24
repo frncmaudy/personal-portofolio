@@ -542,7 +542,7 @@ export function JaklingoCaseStudy() {
           </Link>
 
           <span className="inline-flex items-center rounded-full border border-[#171717]/15 bg-[#E6E0F0]/75 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#171717]">
-            Academic Project · Vol. 05
+            Academic Project · 2025
           </span>
         </div>
 

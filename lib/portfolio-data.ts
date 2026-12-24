@@ -305,7 +305,7 @@ export const PROJECTS: ProjectItem[] = [
     slug: "jaklingo",
     title: "JakLingko: Usability & User Needs Analysis",
     category: "Academic & Tech",
-    year: "2024",
+    year: "2025",
     accent: "pink",
     bentoSize: "standard",
     thumbnailLabel: "JakLingko HCI Case Study",
