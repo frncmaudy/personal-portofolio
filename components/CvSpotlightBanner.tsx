@@ -106,7 +106,7 @@ export function CvSpotlightBanner() {
   };
 
   return (
-    <div className="relative z-30 my-6 sm:my-7 w-full">
+    <div className="relative z-30 mt-6 sm:mt-7 mb-8 sm:mb-9 w-full">
       <motion.a
         ref={bannerRef}
         href="/Fiorencia-Maudy-CV.pdf"
@@ -166,20 +166,20 @@ export function CvSpotlightBanner() {
           />
         )}
 
-        {/* Single-Line Editorial Ticker + Fixed Magnetic CTA */}
-        <div className="relative z-10 flex h-[64px] sm:h-[66px] w-full items-center justify-between gap-3 sm:gap-5 px-4 sm:px-6">
-          {/* Left/Center: Seamless Animated Marquee with Edge Fade Masks */}
+        {/* Full-Width Marquee Background + Centered Magnetic CTA */}
+        <div className="relative z-10 flex h-[64px] sm:h-[66px] w-full items-center justify-center">
+          {/* Full-Width Seamless Animated Marquee with Edge & Center Fade Masks */}
           <div
-            className="relative flex-1 min-w-0 overflow-hidden"
+            className="pointer-events-none absolute inset-0 flex items-center overflow-hidden"
             style={{
               maskImage:
-                "linear-gradient(to right, transparent 0%, black 3.5%, black 96.5%, transparent 100%)",
+                "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.9) 3%, rgba(0,0,0,0.9) 36%, rgba(0,0,0,0.15) 44%, transparent 48%, transparent 52%, rgba(0,0,0,0.15) 56%, rgba(0,0,0,0.9) 64%, rgba(0,0,0,0.9) 97%, transparent 100%)",
               WebkitMaskImage:
-                "linear-gradient(to right, transparent 0%, black 3.5%, black 96.5%, transparent 100%)",
+                "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.9) 3%, rgba(0,0,0,0.9) 36%, rgba(0,0,0,0.15) 44%, transparent 48%, transparent 52%, rgba(0,0,0,0.15) 56%, rgba(0,0,0,0.9) 64%, rgba(0,0,0,0.9) 97%, transparent 100%)",
             }}
           >
             {prefersReducedMotion ? (
-              <div className="flex items-center overflow-hidden whitespace-nowrap">
+              <div className="flex w-full items-center justify-between overflow-hidden whitespace-nowrap px-6">
                 <MarqueeSegment />
               </div>
             ) : (
@@ -198,36 +198,36 @@ export function CvSpotlightBanner() {
             )}
           </div>
 
-          {/* Right: Fixed Magnetic "View My CV" Focal CTA */}
+          {/* Center: Stationary Magnetic "View My CV" Focal CTA */}
           <motion.span
             ref={ctaRef}
-            initial={prefersReducedMotion ? false : { opacity: 0, y: 8, scale: 0.94 }}
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 10, scale: 0.9 }}
             whileInView={{ opacity: 1, y: 0, scale: 1 }}
             viewport={{ once: true, amount: 0.4 }}
             transition={{
               type: "spring",
-              stiffness: 280,
-              damping: 22,
-              delay: 0.2,
+              stiffness: 260,
+              damping: 20,
+              delay: 0.16,
             }}
             style={prefersReducedMotion ? undefined : { x: magX, y: magY }}
-            className="relative shrink-0 inline-flex items-center"
+            className="relative z-20 inline-flex items-center"
           >
             <motion.span
               animate={
                 ctaHovered && !prefersReducedMotion
-                  ? { scale: 1.04 }
+                  ? { scale: 1.05 }
                   : { scale: 1 }
               }
               transition={{ type: "spring", stiffness: 320, damping: 22 }}
-              className="relative inline-flex items-center gap-2 rounded-full border border-[#F8F7F2] bg-[#F8F7F2] px-4 py-1.5 sm:px-5 sm:py-2 text-xs sm:text-sm font-bold tracking-wide text-[#2B361C] shadow-[0_2px_14px_rgba(0,0,0,0.16)] transition-colors duration-200 group-hover:bg-[#FFFFFF] group-hover:shadow-[0_4px_18px_rgba(248,244,218,0.28)]"
+              className="relative inline-flex items-center gap-2 rounded-full border border-[#F2C94C]/55 bg-[#F8F7F2] px-5 py-2 sm:px-6 sm:py-2 text-xs sm:text-[15px] font-extrabold tracking-[0.02em] text-[#2B361C] shadow-[0_0_24px_rgba(242,201,76,0.34),0_4px_16px_rgba(0,0,0,0.18)] transition-all duration-200 group-hover:border-[#F2C94C]/85 group-hover:bg-[#FFFFFF] group-hover:shadow-[0_0_32px_rgba(242,201,76,0.52),0_6px_20px_rgba(0,0,0,0.22)]"
             >
               <span className="relative">
                 View My CV
                 {/* Subtle Animated Underline */}
                 <span
                   aria-hidden="true"
-                  className={`absolute inset-x-0 -bottom-0.5 h-[1.5px] origin-left bg-[#465532]/80 transition-transform duration-300 ${
+                  className={`absolute inset-x-0 -bottom-0.5 h-[1.5px] origin-left bg-[#465532]/85 transition-transform duration-300 ${
                     ctaHovered ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
                   }`}
                 />
@@ -248,6 +248,69 @@ export function CvSpotlightBanner() {
           </motion.span>
         </div>
       </motion.a>
+
+      {/* Subtle Handwritten Directional Cue Below Centered Button */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none mt-1.5 flex w-full justify-center"
+      >
+        <div className="flex items-end gap-1.5 translate-x-7 sm:translate-x-9 select-none">
+          <motion.svg
+            width="44"
+            height="32"
+            viewBox="0 0 44 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            animate={
+              prefersReducedMotion
+                ? undefined
+                : { y: [0, -2, 0], rotate: [0, -1.5, 0] }
+            }
+            transition={
+              prefersReducedMotion
+                ? undefined
+                : {
+                    duration: 3.4,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                    delay: 1.1,
+                  }
+            }
+            className="text-[#556341]/85 -mt-1"
+          >
+            <motion.path
+              d="M40 27C28 25.5 16 19 8 5"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              initial={prefersReducedMotion ? false : { pathLength: 0, opacity: 0 }}
+              whileInView={{ pathLength: 1, opacity: 1 }}
+              viewport={{ once: true, amount: 0.5 }}
+              transition={{ duration: 0.65, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            />
+            <motion.path
+              d="M13.5 7.5C10.5 6.2 8.5 4.8 7.4 3.5C7 5.8 6.5 8.4 5.5 11"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              initial={prefersReducedMotion ? false : { pathLength: 0, opacity: 0 }}
+              whileInView={{ pathLength: 1, opacity: 1 }}
+              viewport={{ once: true, amount: 0.5 }}
+              transition={{ duration: 0.3, delay: 0.72, ease: "easeOut" }}
+            />
+          </motion.svg>
+          <motion.span
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 4 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.45, delay: 0.86, ease: "easeOut" }}
+            className="font-hand text-[20px] sm:text-[22px] leading-none tracking-wide text-[#556341] rotate-3 pb-0.5"
+          >
+            Click here!
+          </motion.span>
+        </div>
+      </div>
     </div>
   );
 }
