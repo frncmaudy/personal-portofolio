@@ -166,6 +166,26 @@
   animation: frame-sway 1.6s cubic-bezier(0.36, 0.07, 0.19, 0.97) 1;
 }
 
+@keyframes cv-marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.cv-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: cv-marquee-scroll 34s linear infinite;
+}
+
+.cv-banner-group:hover .cv-marquee-track {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

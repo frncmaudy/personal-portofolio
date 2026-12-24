@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion } from "motion/react";
 import { SplitTextReveal, TextReveal } from "./SplitTextReveal";
+import { CvSpotlightBanner } from "./CvSpotlightBanner";
 
 export function HeroSection() {
   const [scrollY, setScrollY] = useState(0);
@@ -43,7 +44,8 @@ export function HeroSection() {
   const scrollHintOpacity = Math.max(0, 1 - scrollY / 110);
 
   return (
-    <section
+    <>
+      <section
       id="home"
       className="relative overflow-hidden border-b border-[#171717]/15 bg-gradient-to-b from-[#F8F7F2] via-[#F2F6F9] to-[#F8F7F2] pt-20"
     >
@@ -573,5 +575,8 @@ export function HeroSection() {
         </div>
       </div>
     </section>
+
+      <CvSpotlightBanner />
+    </>
   );
 }
