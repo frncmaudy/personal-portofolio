@@ -6,6 +6,7 @@ import { SipenaCaseStudy } from "@/components/SipenaCaseStudy";
 import { NusaraCaseStudy } from "@/components/NusaraCaseStudy";
 import { CropYieldCaseStudy } from "@/components/CropYieldCaseStudy";
 import { BeexplorationCaseStudy } from "@/components/BeexplorationCaseStudy";
+import { JaklingoCaseStudy } from "@/components/JaklingoCaseStudy";
 
 export function generateStaticParams() {
   return PROJECTS.map((project) => ({
@@ -55,6 +56,10 @@ export default async function ProjectCaseStudyPage({
 
   if (project.slug === "beexploration") {
     return <BeexplorationCaseStudy />;
+  }
+
+  if (project.slug === "jaklingo") {
+    return <JaklingoCaseStudy />;
   }
 
   const otherProjects = PROJECTS.filter((p) => p.slug !== project.slug);

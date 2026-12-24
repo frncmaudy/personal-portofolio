@@ -37,10 +37,11 @@ const BOOK_SURFACE_STYLE: Record<
       "repeating-linear-gradient(180deg, rgba(38, 39, 32, 0.04) 0px, rgba(38, 39, 32, 0.04) 1px, transparent 1px, transparent 11px), linear-gradient(160deg, #F5F1E4 0%, #E5DFCA 100%)",
   },
   pink: {
-    // Ivory + Soft Sage blend
-    backgroundColor: "#F4F2E6",
+    // Muted Lavender (#E6E0F0) with subtle paper texture
+    backgroundColor: "#E6E0F0",
     backgroundImage:
-      "repeating-linear-gradient(45deg, rgba(146, 157, 115, 0.08) 0px, rgba(146, 157, 115, 0.08) 1px, transparent 1px, transparent 11px), repeating-linear-gradient(-45deg, rgba(146, 157, 115, 0.08) 0px, rgba(146, 157, 115, 0.08) 1px, transparent 1px, transparent 11px)",
+      "radial-gradient(rgba(38, 39, 32, 0.065) 1px, transparent 1px), linear-gradient(160deg, #EEEAF6 0%, #DCD4EC 100%)",
+    backgroundSize: "11px 11px, 100% 100%",
   },
   green: {
     // Soft Sage (#DCE2C6)
@@ -162,7 +163,7 @@ export function ProjectsSection() {
               </p>
             </div>
           ) : (
-            <div className="relative mx-auto max-w-4xl">
+            <div className="relative mx-auto max-w-5xl">
               {/* Handwritten Annotation + Curved Arrow ("Take a peek!") */}
               <div
                 aria-hidden="true"
@@ -271,7 +272,7 @@ export function ProjectsSection() {
               </svg>
 
               {/* Standing Editorial Books Emerging from the Shelf Pocket */}
-              <div className="relative z-10 grid grid-cols-1 gap-4 px-4 sm:grid-cols-2 lg:grid-cols-4 sm:px-8">
+              <div className="relative z-10 grid grid-cols-1 gap-4 px-4 sm:grid-cols-2 lg:grid-cols-5 sm:px-6">
                 {filteredProjects.map((project, idx) => {
                   const isPulling = pullingSlug === project.slug;
                   const tiltClass =

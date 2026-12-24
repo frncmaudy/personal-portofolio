@@ -100,6 +100,7 @@ export const ABOUT_CONTENT = {
       "Data Analytics",
       "Business Intelligence",
       "Entrepreneurship",
+      "Human–Computer Interaction",
     ],
   },
   areasOfInterest: [
@@ -299,6 +300,33 @@ export const PROJECTS: ProjectItem[] = [
     ],
     outcome:
       "A cohesive product and business concept connecting consumer problems, Business Model Canvas structure, and proposed brand positioning.",
+  },
+  {
+    slug: "jaklingo",
+    title: "JakLingko: Usability & User Needs Analysis",
+    category: "Academic & Tech",
+    year: "2024",
+    accent: "pink",
+    bentoSize: "standard",
+    thumbnailLabel: "JakLingko HCI Case Study",
+    summary:
+      "An academic case study exploring JakLingko's usability, user needs, and potential improvements through Human–Computer Interaction principles.",
+    role: "Human–Computer Interaction",
+    tools: [
+      "HCI Evaluation",
+      "Usability Analysis",
+      "User Personas",
+      "Wireframing",
+    ],
+    problem:
+      "Public transportation users in Jakarta encounter usability, accessibility, and interface clarity challenges when navigating digital transit services.",
+    process: [
+      "Explored the JakLingko application and evaluated its interface against 12 Human–Computer Interaction criteria.",
+      "Identified usability issues, accessibility limitations, and unfamiliar terminology such as BaBe and KaTe.",
+      "Contributed evaluation findings to group persona mapping (3 user groups), improvement recommendations, and wireframe concepts.",
+    ],
+    outcome:
+      "Four academic improvement concepts covering accessibility options, an integrated complaint flow, contextual terminology explanations, and clearer service layouts.",
   },
 ];
 

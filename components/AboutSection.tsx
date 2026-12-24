@@ -557,8 +557,9 @@ export function AboutSection() {
                           <>
                             <strong className="font-semibold text-[#171717]">SIPENA</strong>,{" "}
                             <strong className="font-semibold text-[#171717]">NUSARA</strong>,{" "}
-                            <strong className="font-semibold text-[#171717]">Crop Yield Prediction</strong>, and{" "}
-                            <strong className="font-semibold text-[#171717]">BeeXploration</strong>.
+                            <strong className="font-semibold text-[#171717]">Crop Yield Prediction</strong>,{" "}
+                            <strong className="font-semibold text-[#171717]">BeeXploration</strong>, and{" "}
+                            <strong className="font-semibold text-[#171717]">JakLingko</strong>.
                           </>
                         ),
                         onClick: () => {
